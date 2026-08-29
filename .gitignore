@@ -35,3 +35,6 @@ Thumbs.db
 *.tmp
 .vscode/
 .claude/
+
+# ── Local staging folder for the GitHub upload ──
+/Github/
