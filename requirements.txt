@@ -1,0 +1,10 @@
+# Mechanical Parts Search Engine — dependencies
+# Python 3.8+ required (type hints, dataclasses)
+
+# Excel I/O (forms, reference database, reports)
+openpyxl>=3.0
+
+# Fast fuzzy matching for ranking (recommended).
+# The engine falls back to the stdlib difflib if this is absent,
+# but rapidfuzz is far faster on large reference files.
+rapidfuzz>=3.0

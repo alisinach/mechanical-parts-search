@@ -1,0 +1,110 @@
+{
+ "metrics": {
+  "n_active": 16,
+  "recall_at_1_pct": 93.8,
+  "recall_at_5_pct": 100.0,
+  "above_threshold_count": 9,
+  "precision_above_threshold_pct": 100.0,
+  "false_positives_above_threshold": 0,
+  "correct_with_ambiguity_flag": "5/15",
+  "date": "2026-08-26"
+ },
+ "per_case": [
+  {
+   "id": "G01",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 100.0
+  },
+  {
+   "id": "G02",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 99.15
+  },
+  {
+   "id": "G03",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 100.0
+  },
+  {
+   "id": "G04",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 100.0
+  },
+  {
+   "id": "G05",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 100.0
+  },
+  {
+   "id": "G06",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 100.0
+  },
+  {
+   "id": "G07",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 82.83
+  },
+  {
+   "id": "G08",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 82.22
+  },
+  {
+   "id": "G09",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 69.62
+  },
+  {
+   "id": "G10",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 56.5
+  },
+  {
+   "id": "G11",
+   "r1_hit": false,
+   "r5_hit": true,
+   "score1": 81.05
+  },
+  {
+   "id": "G12",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 100.0
+  },
+  {
+   "id": "G13",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 88.02
+  },
+  {
+   "id": "G14",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 100.0
+  },
+  {
+   "id": "G15",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 100.0
+  },
+  {
+   "id": "G16",
+   "r1_hit": true,
+   "r5_hit": true,
+   "score1": 81.76
+  }
+ ]
+}

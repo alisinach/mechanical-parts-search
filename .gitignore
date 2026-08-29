@@ -1,0 +1,37 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ── Data & reference files (large / confidential — not part of the repo) ──
+*.xlsx
+*.xls
+
+# ── Index caches ──
+*.pkl
+
+# ── Generated reports & outputs ──
+*.csv
+*_matched.xlsx
+*+ report.xlsx
+similarity_report*
+
+# ── Debug/scratch files (keep the regression test suites) ──
+_*.py
+!_test_roadmap_*.py
+_*.txt
+sample.txt
+total_samples*.txt
+fix_export.py
+fix_export2.py
+
+# ── Local settings & backups ──
+search_settings.json
+*.bak
+
+# ── OS / editors / local tooling ──
+.DS_Store
+Thumbs.db
+*.tmp
+.vscode/
+.claude/
