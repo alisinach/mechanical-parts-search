@@ -167,6 +167,10 @@ what's pending, and the success criteria.
 
 ---
 
+## License
+
+MIT — see [LICENSE](LICENSE). Use it freely; keep the copyright notice.
+
 ## Notes
 
 - Reference files can be large (tens of MB / hundreds of thousands of rows).
