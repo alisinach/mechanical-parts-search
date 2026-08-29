@@ -6,6 +6,7 @@ __pycache__/
 # ── Data & reference files (large / confidential — not part of the repo) ──
 *.xlsx
 *.xls
+!sample_data/*.xlsx
 
 # ── Index caches ──
 *.pkl
