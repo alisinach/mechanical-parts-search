@@ -17,6 +17,13 @@ for every description row — in the same order as the input form.
 
 ---
 
+## Author
+
+**Ali sina** — [github.com/alisinach](https://github.com/alisinach)
+
+- Bio: Website designer and Mechanical engineer
+- Email: [alisina.changizi@gmail.com](mailto:alisina.changizi@gmail.com)
+
 ## Requirements
 
 | Component   | Version | Notes |
